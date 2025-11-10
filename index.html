@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeoShop - Your Smart Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <div class="logo">🛒 NeoShop</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#wishlist">Wishlist</a>
+      <a href="#cart">Cart</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Welcome to NeoShop</h1>
+    <p>Shop smart, live better — discover deals on trending gadgets!</p>
+    <button class="shop-now">Shop Now</button>
+  </section>
+
+  <!-- Product Section -->
+  <section id="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Smartphone">
+        <h3>Smartphone Pro</h3>
+        <p class="price">₹29,999</p>
+        <p class="desc">A sleek design, fast processor, and excellent camera performance.</p>
+        <p class="rating">⭐⭐⭐⭐☆ (4.5)</p>
+        <button class="cart-btn">Add to Cart</button>
+        <button class="wish-btn">Add to Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Headphones">
+        <h3>Wireless Headphones</h3>
+        <p class="price">₹2,499</p>
+        <p class="desc">Immersive sound quality and all-day comfort for music lovers.</p>
+        <p class="rating">⭐⭐⭐⭐⭐ (5.0)</p>
+        <button class="cart-btn">Add to Cart</button>
+        <button class="wish-btn">Add to Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Smartwatch">
+        <h3>Smart Watch</h3>
+        <p class="price">₹3,999</p>
+        <p class="desc">Track fitness, heart rate, and stay connected anytime.</p>
+        <p class="rating">⭐⭐⭐⭐ (4.0)</p>
+        <button class="cart-btn">Add to Cart</button>
+        <button class="wish-btn">Add to Wishlist</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Speaker">
+        <h3>Bluetooth Speaker</h3>
+        <p class="price">₹1,499</p>
+        <p class="desc">Compact design with deep bass and crystal clear sound.</p>
+        <p class="rating">⭐⭐⭐⭐☆ (4.3)</p>
+        <button class="cart-btn">Add to Cart</button>
+        <button class="wish-btn">Add to Wishlist</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Wishlist -->
+  <section id="wishlist">
+    <h2>Your Wishlist</h2>
+    <ul id="wishlistItems"></ul>
+  </section>
+
+  <!-- Cart -->
+  <section id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@neoshop.com</p>
+    <p>Phone: +91 98765 12345</p>
+    <p>Address: NeoShop HQ, Bengaluru, India</p>
+  </section>
+
+  <footer>
+    © 2025 NeoShop | Designed with ❤
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
